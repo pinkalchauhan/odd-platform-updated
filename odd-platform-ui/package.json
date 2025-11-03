@@ -72,7 +72,7 @@
     "react-redux": "^8.0.1",
     "react-router-dom": "^6.9.0",
     "react-truncate-markup": "^5.1.2",
-    "styled-components": "^5.3.5",
+    "styled-components": "^6.1.19",
     "typesafe-actions": "^5.1.0",
     "use-debounce": "^8.0.1",
     "uuid": "^9.0.0",
